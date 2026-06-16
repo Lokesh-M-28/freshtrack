@@ -1,0 +1,11 @@
+﻿,Food,Category,Temperature,Humidity,Days Stored,Quantity,Expiry Days Left,Money Saved,CO2 Reduced,Status
+0,Milk,Dairy,4,50,2,1,2,20,0.2,Fresh
+1,Apple,Fruit,10,60,3,6,3,30,0.3,Fresh
+2,Bread,Bakery,25,65,4,1,1,10,0.1,Expiring
+3,Tomato,Vegetable,20,70,5,10,0,5,0.05,Spoiled
+4,Cheese,Dairy,5,55,3,1,5,40,0.4,Fresh
+5,Egg,Protein,8,60,2,12,7,25,0.25,Fresh
+6,Banana,Fruit,22,75,4,5,1,15,0.15,Expiring
+7,Carrot,Vegetable,10,65,2,8,4,18,0.18,Fresh
+8,Yogurt,Dairy,4,50,3,2,2,35,0.35,Fresh
+9,Chicken,Meat,3,45,5,1,1,50,0.5,Expiring
